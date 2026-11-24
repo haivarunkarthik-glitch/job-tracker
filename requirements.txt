@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pydantic-settings
+pyjwt
+bcrypt
+email-validator
+python-multipart
+pytest
+httpx

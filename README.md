@@ -33,6 +33,7 @@ A REST API built with **FastAPI**, **SQLAlchemy 2.0**, and **PostgreSQL** to tra
 3.**Start PostgreSQL:**
 
 Start your local Postgres container (or only the db service from Docker Compose):
+    
     docker compose up -d db
 
 4.**Start the FastAPI server:**

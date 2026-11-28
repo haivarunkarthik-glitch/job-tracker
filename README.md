@@ -25,7 +25,7 @@ A REST API built with **FastAPI**, **SQLAlchemy 2.0**, and **PostgreSQL** to tra
    .\venv\Scripts\Activate.ps1
    pip install -r requirements.txt
 
-2.**Create a .env file in the project root:
+2.**Create a .env file in the project root:**
     DATABASE_URL=postgresql://postgres:postgres@localhost:5432/jobtracker
     SECRET_KEY=replace-with-a-long-random-secret-key\
 

@@ -18,8 +18,22 @@ A REST API built with **FastAPI**, **SQLAlchemy 2.0**, and **PostgreSQL** to tra
 - `tests/`: Automated test suite (`pytest`) using an in-memory SQLite override
 
 ## Running Locally
-1. Create and activate a virtual environment, then install dependencies:
+
+1. **Create and activate a virtual environment, then install dependencies:**
    ```powershell
    python -m venv venv
    .\venv\Scripts\Activate.ps1
    pip install -r requirements.txt
+
+2.**Create a .env file in the project root:
+    DATABASE_URL=postgresql://postgres:postgres@localhost:5432/jobtracker
+    SECRET_KEY=replace-with-a-long-random-secret-key\
+
+3.**Start PostgreSQL:**
+Start your local Postgres container (or only the db service from Docker Compose):
+    docker compose up -d db
+
+4.**Start the FastAPI server:**
+
+    uvicorn app.main:app --reload --port 8001
+

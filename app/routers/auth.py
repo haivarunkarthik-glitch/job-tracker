@@ -19,3 +19,14 @@ def register(data: schemas.UserCreate, db: Session = Depends(get_db)):
     db.commit()
     db.refresh(user)
     return user
+
+
+@router.post("/login", response_model=schemas.Token)
+
+
+def login(form: OAuth2PasswordRequestForm = Depends(), db: Session = Depends(get_db)):
+    # OAuth2 form field is called "username"; we use it for the email
+    user = db.scalar(select(User).where(User.email == form.username))
+    if not user or not security.verify_password(form.password, user.hashed_password):
+        raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Incorrect email or password")
+    return schemas.Token(access_token=security.create_access_token(user.id))

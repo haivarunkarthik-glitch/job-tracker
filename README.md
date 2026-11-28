@@ -27,7 +27,7 @@ A REST API built with **FastAPI**, **SQLAlchemy 2.0**, and **PostgreSQL** to tra
 
 2.**Create a .env file in the project root:**
     DATABASE_URL=postgresql://postgres:postgres@localhost:5432/jobtracker
-    SECRET_KEY=replace-with-a-long-random-secret-key\
+    SECRET_KEY=replace-with-a-long-random-secret-key
 
 3.**Start PostgreSQL:**
 Start your local Postgres container (or only the db service from Docker Compose):

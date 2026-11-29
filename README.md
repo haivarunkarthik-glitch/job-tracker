@@ -1,6 +1,6 @@
 # Job Application Tracker API
 
-A REST API built with **FastAPI**, **SQLAlchemy 2.0**, and **PostgreSQL** to track co-op and internship applications, filter/search/paginate entries, view application status stats, and isolate user data via JWT authentication. I have only used python to build this project. It is an interesting project to learn backend coding and how the code works.
+A REST API built with **FastAPI**, **SQLAlchemy 2.0**, and **PostgreSQL** to track co-op and internship applications, filter/search/paginate entries, view application status stats, and isolate user data via JWT authentication. I have only used python to build this project. It is an interesting project to learn backend coding and how the code works. It is specially created for beginners in computer science and somputer engineering.
 
 ## Tech Stack
 - **Framework:** FastAPI + Uvicorn
